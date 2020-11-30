@@ -3,7 +3,7 @@ All you need to do is to call the plugin's events, just as you would call any ot
 
 Follow the below to see some examples!
 
-**Spigot**
+### Spigot
 
 <ins>PlayerStateChangeEvent</ins>
 ```java
@@ -32,7 +32,7 @@ public class PlayerFailedAuthenticationEventExample implements Listener {
 ```
 
 
-**Buneecord**
+### Buneecord
 
 <ins>PlayerStateChangeEvent</ins>
 ```java
