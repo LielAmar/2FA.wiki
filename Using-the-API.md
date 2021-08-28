@@ -34,7 +34,7 @@ public class PlayerFailedAuthenticationEventExample implements Listener {
 ```
 
 
-### Buneecord
+### Buneecord Examples
 
 <ins>PlayerStateChangeEvent</ins> (Called whenever a player's authentication state changes)
 ```java
