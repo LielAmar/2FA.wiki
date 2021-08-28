@@ -18,7 +18,3 @@ If you didn't find an answer to your question, you can contact us in [various di
 
 ### Q: 2FA asks me to authenticate everytime I join a different server in my network
 * **A:** You need to have 2FA included in your proxies as well for it to sync authentication between servers.
-
-----------------------------------
-
-**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
