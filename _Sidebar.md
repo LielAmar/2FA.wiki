@@ -24,9 +24,9 @@
 * [Messages.yml](https://github.com/LielAmar/2FA/wiki/Configuration#configyml-bungeecord-version)
 
 **Frequently Asked Questions**
-* [Q: The plugin doesn't work](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-the-plugin-doesnt-work)
-* [Q: Whenever I scan the QR code and enter the code in my authenticator, the plugin says the code is invalid](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-whenever-i-scan-the-qr-code-and-enter-the-code-in-my-authenticator-the-plugin-says-the-code-is-invalid)
-* [Q: 2FA asks me to authenticate everytime I join a different server in my network](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-2fa-asks-me-to-authenticate-everytime-i-join-a-different-server-in-my-network)
+* [The plugin doesn't work](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-the-plugin-doesnt-work)
+* [Scanning the QR code and entering it fails](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-whenever-i-scan-the-qr-code-and-enter-the-code-in-my-authenticator-the-plugin-says-the-code-is-invalid)
+* [2FA asks me to authenticate everytime I switch servers](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-2fa-asks-me-to-authenticate-everytime-i-join-a-different-server-in-my-network)
 
 **Using The API**
 * [Spigot Examples](https://github.com/LielAmar/2FA/wiki/Using-the-API#spigot-examples)
