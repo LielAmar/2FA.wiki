@@ -3,7 +3,6 @@
 * \<Argument\> - required argument
 * [Argument] - Optional argument
 
-## 2FA Commands
 ### /2FA
 * **Description:** Starts the 2FA set-up or displays the Help page if 2FA is already set-up for the player
 * **Permission:** `2fa.use`
