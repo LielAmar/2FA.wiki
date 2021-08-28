@@ -6,7 +6,7 @@ Welcome to the Two Factor Authentication Wiki!
 
 * [Features](#features)
 * [Installation](#installation)
-* [Suggestions & Bugs](#suggestions-bugs)
+* [Suggestions & Bugs](#suggestions--bugs)
 * [Donation](#donation)
 * [Servers using 2FA](#servers-using-2fa)
 * [Talk To Us](#talk-to-us)
