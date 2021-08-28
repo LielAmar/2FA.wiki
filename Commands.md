@@ -1,4 +1,4 @@
-# Two Factor Authentication Commands
+# 2FA Commands
 
 * \<Argument\> - required argument
 * [Argument] - Optional argument
