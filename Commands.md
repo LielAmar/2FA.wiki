@@ -53,7 +53,3 @@
 * **Permission:** `2fa.report`
 * **Aliases:** `/2fa print`, `/2fa info`
 * **Usable in Console?** Yes
-
-----------------------------------
-
-**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
