@@ -5,6 +5,7 @@ Welcome to the Two Factor Authentication Wiki!
 ----------------------------------
 
 * [Features](#features)
+* [Requirements](#requirements)
 * [Installation](#installation)
 * [Suggestions & Bugs](#suggestions--bugs)
 * [Donation](#donation)
@@ -29,10 +30,13 @@ Welcome to the Two Factor Authentication Wiki!
 * Easy-to-use API
 * [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) support
 
+## Requirements
+* Spigot (or any fork) 1.8.8 and above
+* Java 8-15
+* If you want to use Java 16, please visit our [FAQ](https://github.com/LielAmar/2FA/wiki/)
+
 ## Installation
-1. Download the latest release from either [Spigot](https://www.spigotmc.org/resources/85594/) or [GitHub](https://github.com/LielAmar/2FA/releases/latest).
-2. After downloading, simply drop the JAR file into your /plugins/ folder.
-* Make sure to also put the JAR file in your proxy /plugins/ folder if you have multiple servers!
+Follow our [Installation Guide](https://github.com/LielAmar/2FA/wiki/installation).
 
 ## Suggestions & Bugs
 * If you have any suggestions for the plugin, please open an [issue](https://github.com/LielAmar/2FA/issues) and the development team will consider implementing it as soon as possible.
