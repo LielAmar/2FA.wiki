@@ -34,22 +34,22 @@ Welcome to the Two Factor Authentication Wiki!
 2. After downloading, simply drop the JAR file into your /plugins/ folder.
 * Make sure to also put the JAR file in your proxy /plugins/ folder if you have multiple servers!
 
-# Suggestions & Bugs
+## Suggestions & Bugs
 * If you have any suggestions for the plugin, please open an [issue](https://github.com/LielAmar/2FA/issues) and the development team will consider implementing it as soon as possible.
 * For bug reports, please include your console log as well as the output from the `/2FA report` command.
 
-# Donation
+## Donation
 You can donate towards the development of the plugin through [PayPal](https://www.paypal.com/paypalme/iamlielamar).
 
-# Servers Using 2FA
+## Servers Using 2FA
 TBU
 * Don't see your server? [Talk to us](#talk-to-us) and we will gladly add it!
 
-# Talk To Us
+## Talk To Us
 * [Spigot](https://www.spigotmc.org/members/446937/)
 * [Discord](https://discord.gg/NzgBrqR)
 * [Twitter](https://twitter.com/IamLielAmar)
 
-# Media
+## Media
 ![QR Code Example](https://i.imgur.com/txmZQoe.png)
 ![Pre-Authentication State](https://i.imgur.com/CoxmIdK.png)
