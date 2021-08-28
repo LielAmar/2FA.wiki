@@ -36,3 +36,7 @@ Messages configuration file.
 
 ### Features
 * Change every message sent by the plugin
+
+----------------------------------
+
+**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
