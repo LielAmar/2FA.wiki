@@ -8,8 +8,9 @@ Welcome to the Two Factor Authentication Wiki!
 * [Installation](#installation)
 * [Suggestions & Bugs](#suggestions-bugs)
 * [Donation](#donation)
-* [Media](#media)
 * [Servers using 2FA](#servers-using-2fa)
+* [Talk To Us](#talk-to-us)
+* [Media](#media)
 
 ----------------------------------
 
@@ -40,10 +41,6 @@ Welcome to the Two Factor Authentication Wiki!
 # Donation
 You can donate towards the development of the plugin through [PayPal](https://www.paypal.com/paypalme/iamlielamar).
 
-# Media
-![QR Code Example](https://i.imgur.com/txmZQoe.png)
-![Pre-Authentication State](https://i.imgur.com/CoxmIdK.png)
-
 # Servers Using 2FA
 TBU
 * Don't see your server? [Talk to us](#talk-to-us) and we will gladly add it!
@@ -52,3 +49,7 @@ TBU
 * [Spigot](https://www.spigotmc.org/members/446937/)
 * [Discord](https://discord.gg/NzgBrqR)
 * [Twitter](https://twitter.com/IamLielAmar)
+
+# Media
+![QR Code Example](https://i.imgur.com/txmZQoe.png)
+![Pre-Authentication State](https://i.imgur.com/CoxmIdK.png)
