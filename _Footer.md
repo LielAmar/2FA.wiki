@@ -1,0 +1,1 @@
+**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
