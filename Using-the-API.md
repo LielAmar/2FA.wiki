@@ -1,11 +1,13 @@
+# 2FA Developer API
 Using the Two Factor Authentication API is extremely easy and even new developers can do it!
-All you need to do is to call the plugin's events, just as you would call any other event 👍🏼 
+<br>All you need to do is to call the plugin's events, just as you would call any other Spigot event .
 
-Follow the below to see some examples!
+----------------------------------
 
-### Spigot
+### Spigot Examples
 
-<ins>PlayerStateChangeEvent</ins>
+<ins>PlayerStateChangeEvent</ins> (Called whenever a player's authentication state changes)
+
 ```java
 public class PlayerStateChangeEventExample implements Listener {
 
@@ -18,7 +20,7 @@ public class PlayerStateChangeEventExample implements Listener {
 }
 ```
 
-<ins>PlayerStateChangeEvent</ins>
+<ins>PlayerFailedAuthenticationEvent</ins> (Called whenever a player fails to authenticate)
 ```java
 public class PlayerFailedAuthenticationEventExample implements Listener {
 
@@ -34,7 +36,7 @@ public class PlayerFailedAuthenticationEventExample implements Listener {
 
 ### Buneecord
 
-<ins>PlayerStateChangeEvent</ins>
+<ins>PlayerStateChangeEvent</ins> (Called whenever a player's authentication state changes)
 ```java
 public class BungeePlayerStateChangeEventExample implements Listener {
 
@@ -46,3 +48,7 @@ public class BungeePlayerStateChangeEventExample implements Listener {
     }
 }
 ```
+
+----------------------------------
+
+**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
