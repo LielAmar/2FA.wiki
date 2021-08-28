@@ -9,7 +9,3 @@
     * %2fa_is_required% - Whether this player is required to enable 2FA
   * Added support to delay when loading players' data after a server reload. This is helpful when there are multiple databases with different latencies, and 2FA is dependent on one of the plugins.
     * For example, LuckPerms. Although LuckPerms is loaded before 2FA as a soft-dependency, it doesn't guarantee that the players' permissions would be loaded before 2FA attempts to load the player. Therefore, a certain latency is needed/
-
-----------------------------------
-
-**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
