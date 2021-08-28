@@ -31,7 +31,3 @@ A list of all Two Factor Authentication's permission nodes.
 
 * `2fa.demand`
   * **Description:** Demands players to have 2FA enabled before continuing
-
-----------------------------------
-
-**Go back to [Home Page](https://github.com/LielAmar/2FA/wiki)**
