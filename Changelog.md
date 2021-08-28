@@ -1,4 +1,4 @@
-# Two Factor Authentication Changelog
+# 2FA Changelog
 * 1.5.0 ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.0))
   * Added support to PlaceholderAPI placeholders
     * You can use /papi ecloud download {placeholder} to download and then use any placeholder supported by PlaceholderAPI.
