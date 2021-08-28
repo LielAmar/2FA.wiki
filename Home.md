@@ -1,3 +1,5 @@
+![](https://i.imgur.com/8uMIZ4a.png)
+
 # Two Factor Authentication
 
 Welcome to the Two Factor Authentication Wiki!
