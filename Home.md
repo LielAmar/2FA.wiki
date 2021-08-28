@@ -1,6 +1,6 @@
-![](https://i.imgur.com/8uMIZ4a.png)
-
 # Two Factor Authentication
+
+![2FA Logo](https://i.imgur.com/8uMIZ4a.png)
 
 Welcome to the Two Factor Authentication Wiki!
 
