@@ -1,8 +1,8 @@
 # Two Factor Authentication Configuration
 2FA contains two configuration files
-* [Config.yml File](#config-yml)
-* [Config.yml File (Bungeecord Version)](#config-yml-bungeecord-version)
-* [Messages.yml File](#messages-yml)
+* [Config.yml File](#configyml)
+* [Config.yml File (Bungeecord Version)](#configyml-bungeecord-version)
+* [Messages.yml File](#messagesyml)
 
 ## Config.yml
 Main configuration file of the plugin for Spigot servers.
