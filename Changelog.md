@@ -1,12 +1,12 @@
 # 2FA Changelog
-* 1.5.1 ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.1) [August 30th, 2021])
+* 1.5.1 [August 30th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.1))
   * Improved Version Handling by the plugin
     * The plugin will now save 2 separate version types: Server Version and NMS Version
   * Potentially fixed a bug causing specific Spigot 1.16.4 builds to try to use the built-in dependency loader, although they don't have it
 
 <br>
 
-* 1.5.0 ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.0) [August 28th, 2021])
+* 1.5.0 [August 28th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.0))
   * Added support to PlaceholderAPI placeholders
     * You can use /papi ecloud download {placeholder} to download and then use any placeholder supported by PlaceholderAPI.
   * Added custom placeholders:
