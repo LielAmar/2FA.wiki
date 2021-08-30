@@ -36,4 +36,4 @@
 * **[Permissions](https://github.com/LielAmar/2FA/wiki/Permissions)**
 * **[Placeholders](https://github.com/LielAmar/2FA/wiki/Placeholders)**
 * **[Installation](https://github.com/LielAmar/2FA/wiki/Installation)**
-* **[Change log](https://github.com/LielAmar/2FA/wiki/Changelog)**
+* **[Changelog](https://github.com/LielAmar/2FA/wiki/Changelog)**
