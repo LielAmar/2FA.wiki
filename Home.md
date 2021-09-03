@@ -31,6 +31,7 @@ Welcome to the Two Factor Authentication Wiki!
 * BungeeCord support through Plugin Messaging Channel, allowing cross-server authentication
 * Easy-to-use API
 * [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) support
+* HEX Color support (```&#{HEX}``` - I.E. ```&#FFFFFF```)
 
 ## Requirements
 * Spigot (or any fork) 1.8.8 and above
