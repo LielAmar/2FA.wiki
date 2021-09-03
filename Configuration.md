@@ -4,6 +4,10 @@
 * [Config.yml File (Bungeecord Version)](#configyml-bungeecord-version)
 * [Messages.yml File](#messagesyml)
 
+2FA also support HEX color codes besides the default Minecraft colors.
+* Usage: ```&#{HEX_CODE}```
+* Examples: ```&#FFFFFF, &#009DFF```
+
 ## Config.yml
 Main configuration file of the plugin for Spigot servers.
 
