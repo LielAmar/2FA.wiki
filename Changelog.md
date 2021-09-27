@@ -1,4 +1,11 @@
 # 2FA Changelog
+* **1.5.3 [September 27th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.3))**
+  * The plugin will not disable itself if no dependency management system was able to download dependencies, but rather it'd work with less functionality.
+  * Updated output texts to give more info on errors.
+  * Fixed a bug causing an error if no storage method was loaded.
+
+<br>
+
 * **1.5.2 [September 3rd, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.2))**
   * Added HEX Color Support for Spigot 1.16+
   * 2FA's FileManager will now create, save and load files in UTF-8.
