@@ -7,8 +7,8 @@ If you didn't find an answer to your question, you can contact us in [various di
 ### Q: The plugin doesn't work
 * **A:** If the plugin throws a ```java java.lang.reflect.InaccessibleObjectException``` error, you are most likely using **Java 16**.
 <br>This version of Java makes it harder to download dependencies at runtime, which 2FA implements.
-<br>To avoid this problem you either have to use a different Java version or add the following flag to your start-up file:
-<br>`--add-opens java.base/java.lang=ALL-UNNAMED`
+<br>To avoid this problem you either have to use a different Java version or add the following flags to your start-up file:
+<br>`--add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/java.net=ALL-UNNAMED`
 
 * **A:** If the plugin doesn't work for any other reason, please try to re-install it by removing everything related to 2FA.
 <br> If this doesn't help, please contact us through the ways given at the top of the page :)
