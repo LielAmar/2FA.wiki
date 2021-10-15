@@ -1,4 +1,11 @@
 # 2FA Changelog
+* **1.5.4 [October 15th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.4))**
+  * The plugin now allows server owners to select 2 locations:
+    * <ins>tp-before-auth:</ins> The location players with 2FA enabled would teleport to as soon as they join the server and need to authenticate
+    * <ins>tp-after-auth:</ins> The location players with 2FA enabled would teleport to as soon as they're authenticate/auto authenticate.
+
+<br>
+
 * **1.5.3 [September 27th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.3))**
   * The plugin will not disable itself if no dependency management system was able to download dependencies, but rather it'd work with less functionality.
   * Updated output texts to give more info on errors.
