@@ -1,4 +1,11 @@
 # 2FA Changelog
+* **1.5.5 [November 6th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.5))**
+  * Fixed a bug causing the first player to join a freshly booted spigot server to be able to execute proxy commands
+  * Fixed a bug causing a timed-out callback to not be removed and take up memory
+  * Updated dependencies
+
+<br>
+
 * **1.5.4 [October 15th, 2021] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.4))**
   * The plugin now allows server owners to select 2 locations:
     * <ins>tp-before-auth:</ins> The location players with 2FA enabled would teleport to as soon as they join the server and need to authenticate
