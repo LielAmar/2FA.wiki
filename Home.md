@@ -25,7 +25,7 @@ Welcome to the Two Factor Authentication Wiki!
 ----------------------------------
 
 ## Features
-* Supports all versions from 1.8 to 1.17
+* Supports all versions from 1.8 to 1.18
 * Free to use under the MIT license
 * 100% customization in settings & messages
 * 9 Pre-translated languages ([supported languages](https://crowdin.com/project/2fa))
