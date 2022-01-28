@@ -1,4 +1,12 @@
 # 2FA Changelog
+* **1.5.7 [January 28th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.7))**
+  * Updated H2 to version 2.1.210 to fix a critical RCE exploit
+  * Fixed a bug with Legacy Enum items in versions above 1.13
+  * Added a NULL Key check
+  * Optimized imports and general code cleanup
+
+<br>
+
 * **1.5.6 [January 10th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.6))**
   * Fixed a bug causing a ClassCastException with MapMeta to be thrown in version 1.17+
 
