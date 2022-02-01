@@ -42,8 +42,8 @@ Welcome to the Two Factor Authentication Wiki!
 
 ## Requirements
 * Spigot (or any fork) 1.8.8 and above
-* Java 8-15
-* If you want to use Java 16, please visit our [FAQ](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-the-plugin-doesnt-work)
+* Java 8 (or above)
+* If you want to use Java 16 (or above), please visit our [FAQ](https://github.com/LielAmar/2FA/wiki/Frequently-Asked-Questions#q-the-plugin-doesnt-work)
 
 ## Installation
 Follow our [Installation Guide](https://github.com/LielAmar/2FA/wiki/installation).
