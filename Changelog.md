@@ -3,6 +3,7 @@
   * Updated PostgreSQL to version 42.3.3, patching all security vulnerabilities
   * Added placeholder keywords to the messages.yml configuration.
 
+<br>
 
 * **1.5.7 [January 28th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.7))**
   * Updated H2 to version 2.1.210 to fix a critical RCE exploit
