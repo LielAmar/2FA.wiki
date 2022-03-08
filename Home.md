@@ -35,7 +35,7 @@ Welcome to the Two Factor Authentication Wiki!
 * Multiple storage-types support, including H2, JSON, MySQL, MariaDB, PostgreSQL, and MongoDB
 * IP hashing
 * Ability to remove own/other's 2FA
-* BungeeCord support through Plugin Messaging Channel, allowing cross-server authentication
+* BungeeCord and Velocity support through Plugin Messaging Channel, allowing cross-server authentication
 * Easy-to-use API
 * [PlaceholderAPI](https://github.com/PlaceholderAPI/PlaceholderAPI) support
 * HEX Color support (```&#{HEX}``` - I.E. ```&#FFFFFF```)
