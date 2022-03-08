@@ -1,4 +1,14 @@
 # 2FA Changelog
+* **1.6.0 [March 9th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.6.0))**
+  * Updated LielsUtils to a more stable version with many bug fixes
+  * Changed the way authentications are handled between servers
+  * Added a future-proof system for more options to transfer information between servers (besides proxies)
+  * Improved messages system
+  * Added velocity support
+  * Improved API
+
+<br>
+
 * **1.5.8 [February 23rd, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.5.8))**
   * Updated PostgreSQL to version 42.3.3, patching all security vulnerabilities
   * Added placeholder keywords to the messages.yml configuration.
