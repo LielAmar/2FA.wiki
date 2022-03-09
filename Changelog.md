@@ -1,4 +1,14 @@
 # 2FA Changelog
+* **1.6.1 [March 10th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.6.1))**
+  * Fixed a bug causing internal errors to be thrown whenever tab completing a command
+  * Fixed a bug causing players with no 2fa to be taken as if they have 2fa enabled
+  * Fixed a bug allowing players to use /2fa remove before authenticating
+  * Added more configuration settings for auth communication
+  * Added a new permission: `2fa.alerts`.
+    * Players with this permission will get important alerts from the plugin if it finds any problems with the configuration
+
+<br>
+
 * **1.6.0 [March 9th, 2022] ([Download](https://github.com/LielAmar/2FA/releases/tag/1.6.0))**
   * Updated LielsUtils to a more stable version with many bug fixes
   * Changed the way authentications are handled between servers
