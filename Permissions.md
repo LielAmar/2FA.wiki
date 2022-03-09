@@ -31,3 +31,6 @@ A list of all Two Factor Authentication's permission nodes.
 
 * `2fa.demand`
   * **Description:** Demands players to have 2FA enabled before continuing
+
+* `2fa.alerts`
+  * **Description:** Permission to receive important 2fa alerts
