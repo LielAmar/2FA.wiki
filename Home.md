@@ -1,6 +1,6 @@
 # Two Factor Authentication
 
-![2FA Logo](https://i.imgur.com/8uMIZ4a.png)
+![2FA Logo](https://i.imgur.com/kS8RauH.png)
 
 ![example workflow](https://github.com/lielamar/2fa/actions/workflows/pull_requests.yml/badge.svg)
 [![License](https://img.shields.io/badge/License-MIT-%23ff7057?style=flat)](https://github.com/LielAmar/2FA/blob/master/LICENSE)
@@ -56,7 +56,6 @@ Follow our [Installation Guide](https://github.com/LielAmar/2FA/wiki/installatio
 You can donate towards the development of the plugin through [PayPal](https://www.paypal.com/paypalme/iamlielamar).
 
 ## Servers Using 2FA
-TBU
 * Don't see your server? [Talk to us](#talk-to-us) and we will gladly add it!
 
 ## Talk To Us
@@ -65,5 +64,6 @@ TBU
 * [Twitter](https://twitter.com/IamLielAmar)
 
 ## Media
-![QR Code Example](https://i.imgur.com/txmZQoe.png)
-![Pre-Authentication State](https://i.imgur.com/CoxmIdK.png)
+![QR Code Example](https://i.imgur.com/lLmmbSI.png)
+![Demand Example](https://i.imgur.com/EGx38Ej.png)
+![Auto Authentication Example](https://i.imgur.com/udWGoas.jpg)
