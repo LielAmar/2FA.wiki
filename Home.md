@@ -1,4 +1,4 @@
-# Two Factor Authentication
+# Two-Factor Authentication
 
 ![2FA Logo](https://i.imgur.com/kS8RauH.png)
 
@@ -49,11 +49,11 @@ Welcome to the Two Factor Authentication Wiki!
 Follow our [Installation Guide](https://github.com/LielAmar/2FA/wiki/installation).
 
 ## Suggestions & Bugs
-* If you have any suggestions for the plugin, please open an [issue](https://github.com/LielAmar/2FA/issues) and the development team will consider implementing it as soon as possible.
+* If you have any suggestions for the plugin, please open an [issue](https://github.com/LielAmar/2FA/issues), and the development team will consider implementing it as soon as possible.
 * For bug reports, please include your console log as well as the output from the `/2FA report` command.
 
 ## Donation
-You can donate towards the development of the plugin through [PayPal](https://www.paypal.com/paypalme/iamlielamar).
+You can donate towards developing the plugin through [PayPal](https://www.paypal.com/paypalme/iamlielamar).
 
 ## Servers Using 2FA
 * Don't see your server? [Talk to us](#talk-to-us) and we will gladly add it!
